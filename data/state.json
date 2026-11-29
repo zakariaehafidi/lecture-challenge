@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-11-27",
+  "lastProcessed": "2026-11-28",
   "people": [
     {
       "id": "p1",
@@ -1397,6 +1397,28 @@
       "text": "Essayer le moonwalk pendant 10 secondes.",
       "status": "pending",
       "assignedAt": "2026-11-28T04:50:11+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-11-28-p1",
+      "date": "2026-11-28",
+      "person": "p1",
+      "challengeId": 163,
+      "text": "Prononcer un serment solennel : « Moi, [prénom], je jure de lire mes 20 pages ».",
+      "status": "pending",
+      "assignedAt": "2026-11-29T03:58:40+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-11-28-p2",
+      "date": "2026-11-28",
+      "person": "p2",
+      "challengeId": 4,
+      "text": "Imiter 5 animaux différents à la suite, sans rire.",
+      "status": "pending",
+      "assignedAt": "2026-11-29T03:58:40+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
