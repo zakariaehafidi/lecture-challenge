@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-11-30",
+  "lastProcessed": "2026-12-01",
   "people": [
     {
       "id": "p1",
@@ -1463,6 +1463,28 @@
       "text": "Répéter « un chasseur sachant chasser sans son chien » 5 fois très vite.",
       "status": "pending",
       "assignedAt": "2026-12-01T11:43:34+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-01-p1",
+      "date": "2026-12-01",
+      "person": "p1",
+      "challengeId": 123,
+      "text": "Chanter une chanson avec un balai comme micro, comme dans un clip.",
+      "status": "pending",
+      "assignedAt": "2026-12-02T02:30:04+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-01-p2",
+      "date": "2026-12-01",
+      "person": "p2",
+      "challengeId": 112,
+      "text": "Faire un bonhomme avec des fruits ou des légumes et le présenter.",
+      "status": "pending",
+      "assignedAt": "2026-12-02T02:30:04+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
