@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-01",
+  "lastProcessed": "2026-12-02",
   "people": [
     {
       "id": "p1",
@@ -1485,6 +1485,28 @@
       "text": "Faire un bonhomme avec des fruits ou des légumes et le présenter.",
       "status": "pending",
       "assignedAt": "2026-12-02T02:30:04+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-02-p1",
+      "date": "2026-12-02",
+      "person": "p1",
+      "challengeId": 102,
+      "text": "Faire une battle de danse contre ton ombre.",
+      "status": "pending",
+      "assignedAt": "2026-12-03T07:30:03+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-02-p2",
+      "date": "2026-12-02",
+      "person": "p2",
+      "challengeId": 78,
+      "text": "Fabriquer un chapeau en papier et le porter pour lire 5 lignes de ton livre.",
+      "status": "pending",
+      "assignedAt": "2026-12-03T07:30:03+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
