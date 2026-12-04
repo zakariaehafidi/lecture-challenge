@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-02",
+  "lastProcessed": "2026-12-03",
   "people": [
     {
       "id": "p1",
@@ -1507,6 +1507,28 @@
       "text": "Fabriquer un chapeau en papier et le porter pour lire 5 lignes de ton livre.",
       "status": "pending",
       "assignedAt": "2026-12-03T07:30:03+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-03-p1",
+      "date": "2026-12-03",
+      "person": "p1",
+      "challengeId": 31,
+      "text": "Parler comme un robot pendant 1 minute.",
+      "status": "pending",
+      "assignedAt": "2026-12-04T11:59:31+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-03-p2",
+      "date": "2026-12-03",
+      "person": "p2",
+      "challengeId": 88,
+      "text": "Faire un discours de président pour annoncer une nouvelle loi : « le dessert est obligatoire ».",
+      "status": "pending",
+      "assignedAt": "2026-12-04T11:59:31+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
