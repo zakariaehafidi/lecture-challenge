@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-03",
+  "lastProcessed": "2026-12-04",
   "people": [
     {
       "id": "p1",
@@ -1529,6 +1529,28 @@
       "text": "Faire un discours de président pour annoncer une nouvelle loi : « le dessert est obligatoire ».",
       "status": "pending",
       "assignedAt": "2026-12-04T11:59:31+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-04-p1",
+      "date": "2026-12-04",
+      "person": "p1",
+      "challengeId": 132,
+      "text": "Chanter une chanson en remplaçant chaque mot par « la ».",
+      "status": "pending",
+      "assignedAt": "2026-12-05T04:33:51+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-04-p2",
+      "date": "2026-12-04",
+      "person": "p2",
+      "challengeId": 105,
+      "text": "Raconter ta journée en seulement 10 mots.",
+      "status": "pending",
+      "assignedAt": "2026-12-05T04:33:51+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
