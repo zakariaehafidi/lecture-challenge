@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-04",
+  "lastProcessed": "2026-12-05",
   "people": [
     {
       "id": "p1",
@@ -1551,6 +1551,28 @@
       "text": "Raconter ta journée en seulement 10 mots.",
       "status": "pending",
       "assignedAt": "2026-12-05T04:33:51+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-05-p1",
+      "date": "2026-12-05",
+      "person": "p1",
+      "challengeId": 212,
+      "text": "Raconter ton rêve le plus bizarre avec des gestes.",
+      "status": "pending",
+      "assignedAt": "2026-12-06T04:09:48+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-05-p2",
+      "date": "2026-12-05",
+      "person": "p2",
+      "challengeId": 217,
+      "text": "Faire danser tes sourcils sur une musique pendant 20 secondes.",
+      "status": "pending",
+      "assignedAt": "2026-12-06T04:09:48+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
