@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-05",
+  "lastProcessed": "2026-12-06",
   "people": [
     {
       "id": "p1",
@@ -1573,6 +1573,28 @@
       "text": "Faire danser tes sourcils sur une musique pendant 20 secondes.",
       "status": "pending",
       "assignedAt": "2026-12-06T04:09:48+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-06-p1",
+      "date": "2026-12-06",
+      "person": "p1",
+      "challengeId": 229,
+      "text": "Faire un tuto pour plier une serviette en forme d'animal.",
+      "status": "pending",
+      "assignedAt": "2026-12-07T04:20:15+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-06-p2",
+      "date": "2026-12-06",
+      "person": "p2",
+      "challengeId": 302,
+      "text": "Danser 20 secondes au ralenti.",
+      "status": "pending",
+      "assignedAt": "2026-12-07T04:20:15+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
