@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-06",
+  "lastProcessed": "2026-12-07",
   "people": [
     {
       "id": "p1",
@@ -1595,6 +1595,28 @@
       "text": "Danser 20 secondes au ralenti.",
       "status": "pending",
       "assignedAt": "2026-12-07T04:20:15+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-07-p1",
+      "date": "2026-12-07",
+      "person": "p1",
+      "challengeId": 22,
+      "text": "Mettre tes chaussettes sur les mains et essayer d'ouvrir une bouteille.",
+      "status": "pending",
+      "assignedAt": "2026-12-08T08:35:37+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-07-p2",
+      "date": "2026-12-07",
+      "person": "p2",
+      "challengeId": 225,
+      "text": "Défiler en super-héros avec une serviette en guise de cape.",
+      "status": "pending",
+      "assignedAt": "2026-12-08T08:35:37+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
