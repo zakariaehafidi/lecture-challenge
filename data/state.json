@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-09",
+  "lastProcessed": "2026-12-10",
   "people": [
     {
       "id": "p1",
@@ -1661,6 +1661,28 @@
       "text": "Faire 10 pompes en comptant dans une autre langue (arabe, anglais…).",
       "status": "pending",
       "assignedAt": "2026-12-10T11:19:17+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-10-p1",
+      "date": "2026-12-10",
+      "person": "p1",
+      "challengeId": 262,
+      "text": "Mimer un repas dans un restaurant très chic.",
+      "status": "pending",
+      "assignedAt": "2026-12-11T12:31:00+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-10-p2",
+      "date": "2026-12-10",
+      "person": "p2",
+      "challengeId": 71,
+      "text": "Faire 30 montées de genoux en criant « Allez, allez ! ».",
+      "status": "pending",
+      "assignedAt": "2026-12-11T12:31:00+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
