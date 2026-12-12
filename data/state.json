@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-10",
+  "lastProcessed": "2026-12-11",
   "people": [
     {
       "id": "p1",
@@ -1683,6 +1683,28 @@
       "text": "Faire 30 montées de genoux en criant « Allez, allez ! ».",
       "status": "pending",
       "assignedAt": "2026-12-11T12:31:00+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-11-p1",
+      "date": "2026-12-11",
+      "person": "p1",
+      "challengeId": 237,
+      "text": "Commenter un marathon imaginaire de 20 secondes dont tu es le coureur.",
+      "status": "pending",
+      "assignedAt": "2026-12-12T12:48:24+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-11-p2",
+      "date": "2026-12-11",
+      "person": "p2",
+      "challengeId": 59,
+      "text": "Chanter ton prénom sur l'air de 5 chansons différentes.",
+      "status": "pending",
+      "assignedAt": "2026-12-12T12:48:24+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
