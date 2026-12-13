@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-11",
+  "lastProcessed": "2026-12-12",
   "people": [
     {
       "id": "p1",
@@ -1705,6 +1705,28 @@
       "text": "Chanter ton prénom sur l'air de 5 chansons différentes.",
       "status": "pending",
       "assignedAt": "2026-12-12T12:48:24+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-12-p1",
+      "date": "2026-12-12",
+      "person": "p1",
+      "challengeId": 216,
+      "text": "Imiter un présentateur de jeu télévisé qui annonce que tu as gagné.",
+      "status": "pending",
+      "assignedAt": "2026-12-13T10:35:16+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-12-p2",
+      "date": "2026-12-12",
+      "person": "p2",
+      "challengeId": 16,
+      "text": "Faire une interview de toi-même en changeant de voix pour chaque rôle.",
+      "status": "pending",
+      "assignedAt": "2026-12-13T10:35:16+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
