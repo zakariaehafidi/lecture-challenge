@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-13",
+  "lastProcessed": "2026-12-14",
   "people": [
     {
       "id": "p1",
@@ -1749,6 +1749,28 @@
       "text": "Chanter une berceuse à un vieil objet.",
       "status": "pending",
       "assignedAt": "2026-12-14T10:57:11+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-14-p1",
+      "date": "2026-12-14",
+      "person": "p1",
+      "challengeId": 277,
+      "text": "Présenter la météo du week-end en mimant chaque temps.",
+      "status": "pending",
+      "assignedAt": "2026-12-15T01:50:16+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-14-p2",
+      "date": "2026-12-14",
+      "person": "p2",
+      "challengeId": 79,
+      "text": "Mimer une journée entière de ta vie en 30 secondes.",
+      "status": "pending",
+      "assignedAt": "2026-12-15T01:50:16+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
