@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-15",
+  "lastProcessed": "2026-12-16",
   "people": [
     {
       "id": "p1",
@@ -1793,6 +1793,28 @@
       "text": "Inventer le cri d'un animal qui n'existe pas.",
       "status": "pending",
       "assignedAt": "2026-12-16T02:59:07+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-16-p1",
+      "date": "2026-12-16",
+      "person": "p1",
+      "challengeId": 227,
+      "text": "Faire 20 abdos « bicyclette ».",
+      "status": "pending",
+      "assignedAt": "2026-12-17T03:15:41+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-16-p2",
+      "date": "2026-12-16",
+      "person": "p2",
+      "challengeId": 283,
+      "text": "Dédicacer une chanson à l'autre comme un animateur radio.",
+      "status": "pending",
+      "assignedAt": "2026-12-17T03:15:41+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
