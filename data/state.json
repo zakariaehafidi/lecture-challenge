@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-16",
+  "lastProcessed": "2026-12-17",
   "people": [
     {
       "id": "p1",
@@ -1815,6 +1815,28 @@
       "text": "Dédicacer une chanson à l'autre comme un animateur radio.",
       "status": "pending",
       "assignedAt": "2026-12-17T03:15:41+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-17-p1",
+      "date": "2026-12-17",
+      "person": "p1",
+      "challengeId": 47,
+      "text": "Faire une séance de sport de 1 minute en mode coach ultra motivé.",
+      "status": "pending",
+      "assignedAt": "2026-12-18T02:25:09+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-17-p2",
+      "date": "2026-12-17",
+      "person": "p2",
+      "challengeId": 247,
+      "text": "Faire 25 montées sur la pointe des pieds en chantant.",
+      "status": "pending",
+      "assignedAt": "2026-12-18T02:25:09+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
