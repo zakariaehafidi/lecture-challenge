@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-18",
+  "lastProcessed": "2026-12-19",
   "people": [
     {
       "id": "p1",
@@ -1859,6 +1859,28 @@
       "text": "Faire un saut de joie filmé au ralenti.",
       "status": "pending",
       "assignedAt": "2026-12-19T02:11:26+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-19-p1",
+      "date": "2026-12-19",
+      "person": "p1",
+      "challengeId": 88,
+      "text": "Faire un discours de président pour annoncer une nouvelle loi : « le dessert est obligatoire ».",
+      "status": "pending",
+      "assignedAt": "2026-12-20T01:49:02+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-19-p2",
+      "date": "2026-12-19",
+      "person": "p2",
+      "challengeId": 55,
+      "text": "Raconter le dernier film que tu as vu en 30 secondes, en accéléré.",
+      "status": "pending",
+      "assignedAt": "2026-12-20T01:49:02+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
