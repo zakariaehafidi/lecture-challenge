@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-19",
+  "lastProcessed": "2026-12-20",
   "people": [
     {
       "id": "p1",
@@ -1881,6 +1881,28 @@
       "text": "Raconter le dernier film que tu as vu en 30 secondes, en accéléré.",
       "status": "pending",
       "assignedAt": "2026-12-20T01:49:02+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-20-p1",
+      "date": "2026-12-20",
+      "person": "p1",
+      "challengeId": 291,
+      "text": "Faire 30 secondes de pas chassés dans le salon.",
+      "status": "pending",
+      "assignedAt": "2026-12-21T02:09:10+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-20-p2",
+      "date": "2026-12-20",
+      "person": "p2",
+      "challengeId": 280,
+      "text": "Imiter un astronaute qui marche sur la Lune.",
+      "status": "pending",
+      "assignedAt": "2026-12-21T02:09:10+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
