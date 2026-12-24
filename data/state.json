@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-22",
+  "lastProcessed": "2026-12-23",
   "people": [
     {
       "id": "p1",
@@ -1947,6 +1947,28 @@
       "text": "Chanter le générique d'un dessin animé de ton enfance.",
       "status": "pending",
       "assignedAt": "2026-12-23T03:09:42+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-23-p1",
+      "date": "2026-12-23",
+      "person": "p1",
+      "challengeId": 286,
+      "text": "Raconter une histoire avec 5 mots donnés par l'autre.",
+      "status": "pending",
+      "assignedAt": "2026-12-24T03:26:18+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-23-p2",
+      "date": "2026-12-23",
+      "person": "p2",
+      "challengeId": 219,
+      "text": "Jouer un sketch : un client très difficile au restaurant.",
+      "status": "pending",
+      "assignedAt": "2026-12-24T03:26:18+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
