@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-23",
+  "lastProcessed": "2026-12-24",
   "people": [
     {
       "id": "p1",
@@ -1969,6 +1969,28 @@
       "text": "Jouer un sketch : un client très difficile au restaurant.",
       "status": "pending",
       "assignedAt": "2026-12-24T03:26:18+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-24-p1",
+      "date": "2026-12-24",
+      "person": "p1",
+      "challengeId": 300,
+      "text": "Diriger un orchestre invisible comme un chef d'orchestre.",
+      "status": "pending",
+      "assignedAt": "2026-12-25T03:25:45+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-24-p2",
+      "date": "2026-12-24",
+      "person": "p2",
+      "challengeId": 58,
+      "text": "Faire un tutoriel maquillage… sur une orange.",
+      "status": "pending",
+      "assignedAt": "2026-12-25T03:25:45+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
