@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-24",
+  "lastProcessed": "2026-12-25",
   "people": [
     {
       "id": "p1",
@@ -1991,6 +1991,28 @@
       "text": "Faire un tutoriel maquillage… sur une orange.",
       "status": "pending",
       "assignedAt": "2026-12-25T03:25:45+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-25-p1",
+      "date": "2026-12-25",
+      "person": "p1",
+      "challengeId": 214,
+      "text": "Construire une tour de gobelets et la faire tomber d'un souffle.",
+      "status": "pending",
+      "assignedAt": "2026-12-26T03:13:50+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-25-p2",
+      "date": "2026-12-25",
+      "person": "p2",
+      "challengeId": 277,
+      "text": "Présenter la météo du week-end en mimant chaque temps.",
+      "status": "pending",
+      "assignedAt": "2026-12-26T03:13:50+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
