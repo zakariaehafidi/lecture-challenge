@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-25",
+  "lastProcessed": "2026-12-26",
   "people": [
     {
       "id": "p1",
@@ -2013,6 +2013,28 @@
       "text": "Présenter la météo du week-end en mimant chaque temps.",
       "status": "pending",
       "assignedAt": "2026-12-26T03:13:50+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-26-p1",
+      "date": "2026-12-26",
+      "person": "p1",
+      "challengeId": 272,
+      "text": "Imiter quelqu'un qui marche contre un vent très fort.",
+      "status": "pending",
+      "assignedAt": "2026-12-27T02:23:18+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-26-p2",
+      "date": "2026-12-26",
+      "person": "p2",
+      "challengeId": 137,
+      "text": "Parler uniquement en rimes pendant 1 minute.",
+      "status": "pending",
+      "assignedAt": "2026-12-27T02:23:18+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
