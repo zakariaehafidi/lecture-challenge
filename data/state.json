@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-26",
+  "lastProcessed": "2026-12-27",
   "people": [
     {
       "id": "p1",
@@ -2035,6 +2035,28 @@
       "text": "Parler uniquement en rimes pendant 1 minute.",
       "status": "pending",
       "assignedAt": "2026-12-27T02:23:18+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-27-p1",
+      "date": "2026-12-27",
+      "person": "p1",
+      "challengeId": 130,
+      "text": "Raconter une blague nulle et rire très fort tout(e) seul(e).",
+      "status": "pending",
+      "assignedAt": "2026-12-28T03:02:13+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-27-p2",
+      "date": "2026-12-27",
+      "person": "p2",
+      "challengeId": 136,
+      "text": "Réciter une table de multiplication en rappant.",
+      "status": "pending",
+      "assignedAt": "2026-12-28T03:02:13+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
