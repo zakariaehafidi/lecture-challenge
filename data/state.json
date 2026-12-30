@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-28",
+  "lastProcessed": "2026-12-29",
   "people": [
     {
       "id": "p1",
@@ -2079,6 +2079,28 @@
       "text": "Lire une page de ton livre avec une voix de méchant de film.",
       "status": "pending",
       "assignedAt": "2026-12-29T05:11:13+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-29-p1",
+      "date": "2026-12-29",
+      "person": "p1",
+      "challengeId": 173,
+      "text": "Recréer une photo de toi enfant.",
+      "status": "pending",
+      "assignedAt": "2026-12-30T03:37:03+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-29-p2",
+      "date": "2026-12-29",
+      "person": "p2",
+      "challengeId": 70,
+      "text": "Faire semblant d'être un youtubeur qui teste un nouveau… crayon.",
+      "status": "pending",
+      "assignedAt": "2026-12-30T03:37:03+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
