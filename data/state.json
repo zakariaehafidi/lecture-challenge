@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-30",
+  "lastProcessed": "2026-12-31",
   "people": [
     {
       "id": "p1",
@@ -2123,6 +2123,28 @@
       "text": "Faire un tuto « comment faire un câlin à un coussin ».",
       "status": "pending",
       "assignedAt": "2026-12-31T03:29:27+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-31-p1",
+      "date": "2026-12-31",
+      "person": "p1",
+      "challengeId": 219,
+      "text": "Jouer un sketch : un client très difficile au restaurant.",
+      "status": "pending",
+      "assignedAt": "2027-01-01T03:38:38+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2026-12-31-p2",
+      "date": "2026-12-31",
+      "person": "p2",
+      "challengeId": 144,
+      "text": "Dire une phrase entière à l'envers : « revoir au, jour bon ».",
+      "status": "pending",
+      "assignedAt": "2027-01-01T03:38:38+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
