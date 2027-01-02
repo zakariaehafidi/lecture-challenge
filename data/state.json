@@ -1,7 +1,7 @@
 {
   "version": 1,
   "startDate": "2026-09-26",
-  "lastProcessed": "2026-12-31",
+  "lastProcessed": "2027-01-01",
   "people": [
     {
       "id": "p1",
@@ -2145,6 +2145,28 @@
       "text": "Dire une phrase entière à l'envers : « revoir au, jour bon ».",
       "status": "pending",
       "assignedAt": "2027-01-01T03:38:38+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2027-01-01-p1",
+      "date": "2027-01-01",
+      "person": "p1",
+      "challengeId": 42,
+      "text": "Faire un discours de remerciement comme si tu gagnais un Oscar… pour avoir fait la vaisselle.",
+      "status": "pending",
+      "assignedAt": "2027-01-02T03:37:50+01:00",
+      "validatedAt": null,
+      "validatedBy": null
+    },
+    {
+      "id": "2027-01-01-p2",
+      "date": "2027-01-01",
+      "person": "p2",
+      "challengeId": 134,
+      "text": "Faire 25 squats en tenant ton livre au-dessus de la tête.",
+      "status": "pending",
+      "assignedAt": "2027-01-02T03:37:50+01:00",
       "validatedAt": null,
       "validatedBy": null
     }
